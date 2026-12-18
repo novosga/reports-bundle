@@ -216,7 +216,7 @@ class ReportService
                 'c',
             ])
             ->join('e.servico', 's')
-            ->join('e.usuario', 'u')
+            ->leftJoin('e.usuario', 'u')
             ->leftJoin('e.cliente', 'c')
             ->where('e.unidade = :unidade')
             ->andWhere('e.dataChegada >= :dataInicial')
